@@ -195,6 +195,9 @@ De hamvraag na dit onderzoek is: "wat ga ik gebruiken? CSS, Sass, Scss of Less?"
 Voordelen
 * Makkelijke syntax
 
+Nadelen
+* Wordt snel onoverzichtelijk
+
 ### Sass
 voordelen
 * Schoner
