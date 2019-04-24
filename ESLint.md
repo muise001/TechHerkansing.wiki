@@ -29,7 +29,7 @@ Let er bij de eerste optie op dat je deze linter op het hoogste niveau in je app
 ## De Linter is geïnstalleerd... wat nu?
 Je linter staat nu klaar om gebruikt te worden. Maar wat wil je allemaal gaan linten? Dat is een goeie vraag, vooral met meer dan 270 individuele lint-opties. 
 
-In het begin dacht ik: "moet ik nou die hele linter handmatig samenstellen?". Dat leek me veel gedoe. Ik ben toen gaan kijken naar opties van voor geconfigureerde linters. Je hebt hele bekende zoals die van "Airbnb" en onbekende packages op [npmjs.com](npmjs.com). Verder kan je googlen tot je een ons weegt, maar uiteindelijk kom je altijd bij de - op het eerste gezicht - slecht gedocumenteerde website van ESLint. In de "getting started" tab laten ze je kennis maken met hun meest "basic" functionaliteiten. Dan denk je... is dit alles...? Na de hele site uitgeplozen te hebben kwam ik bij een plek waar je zelf je linter kan samenstellen door gemakkelijk checkboxes aan of uit te vinken. Daarna kan je deze configuratie makkelijk downloaden en in je project neerzetten.
+In het begin dacht ik: "moet ik nou die hele linter handmatig samenstellen?". Dat leek me veel gedoe. Ik ben toen gaan kijken naar opties van voor geconfigureerde linters. Je hebt hele bekende zoals die van "Airbnb" en onbekende packages op [npmjs.com](npmjs.com). Verder kan je googlen tot je een ons weegt, maar uiteindelijk kom je altijd bij de - op het eerste gezicht - slecht gedocumenteerde website van ESLint. In de "getting started" tab laten ze je kennis maken met hun meest "basic" functionaliteiten. Dan denk je... is dit alles...? Na de hele site uitgeplozen te hebben kwam ik bij [een plek waar je zelf je linter kan samenstellen](https://eslint.org/demo/) door gemakkelijk checkboxes aan of uit te vinken. Daarna kan je deze configuratie makkelijk downloaden en in je project neerzetten.
 
 ## Mijn linter
 uiteindelijk is dit mijn linter geworden 
@@ -100,4 +100,5 @@ uiteindelijk is dit mijn linter geworden
 ```
 
 ### Bronnen 
+* [ESlint](https://eslint.org/)
 * [Why You Should Always Use a Linter](https://medium.com/dailyjs/why-you-should-always-use-a-linter-and-or-pretty-formatter-bb5471115a76)
