@@ -76,10 +76,15 @@ De uitstraling van de pagina ziet er speels uit en vooral gericht op jongeren. W
 
 **Martine**: Ja, maar ik klikte gewoon op alles om te kijken wat het zou doen. 
 
-3. Waarom hebben alle gebruikers zulke korte teksten? Dan kan ik er toch niet achterkomen hoe ze zijn? En waarom staat "Kinderen" erbij? misschien wil ik dat wel helemaal niet zeggen.
+3. Waarom hebben alle gebruikers zulke korte teksten? Dan kan ik er toch niet achterkomen hoe ze zijn? En waarom staat "Kinderen" erbij? misschien wil ik dat wel helemaal niet zeggen. En waarom kan ik niet op de knoppen bovenin drukken?
 
 4. Ja, het sluit toch allemaal goed op elkaar aan? en de kleuren zijn hetzelfde. Je kan zien dat het bij elkaar hoort.
 
 5. Ik zou het iets minder "kinderachtig" maken. 
 
 6. Nee, de home-pagina ziet er een beetje onbetrouwbaar uit. Alleen de wolk vind ik wel heel leuk. De letters zijn mij ook wat onserieus. Ik zou liever dan een wat serieuzere uitstraling willen bij een datingsite.
+
+## De resultaten
+Na deze test heb ik beter inzicht gekregen in wat mijn doelgroep wilt. Zo blijkt dat het lettertype dat ik gekozen heb, niet de voorkeur heeft van mijn testpersonen. Ook zal ik de kleur van de navigatie-balk aanpassen naar een kleur die consistenter is. En de taal volledig Nederlands maken. Verder ga ik het invoer-veld kinderen weghalen. Als mensen dat willen vertellen kunnen ze dat doen in de chat of schrijven in hun "Bio". Ook ga ik het secondaire lettertype aanpassen naar "Sans-serif". 
+
+De doelgroep was inderdaad enthousiaster over de site dan de "niet doelgroep". Alleen vonden ze betrouwbaarheid en naamsbekendheid veel belangrijker dan dat ik had verwacht. 
