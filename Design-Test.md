@@ -28,8 +28,7 @@ Waarom ben ik niet meteen ingelogd nadat ik een account heb aangemaakt? Ik ben n
 
 5. Het lettertype, omdat ik het een beetje een slordig lettertype vind. Oude mensen zouden dit bijvoorbeeld moeilijk kunnen lezen. Ik houd meer van lichte bolle lettertypes
 
-6. 
-**Lola**: Nee, ik zou het niet gebruiken omdat het niet een bekende datingsite is. Ik zou eerder kiezen voor Lexa vanwege hun naamsbekendheid.
+6. Nee, ik zou het niet gebruiken omdat het niet een bekende datingsite is. Ik zou eerder kiezen voor Lexa vanwege hun naamsbekendheid.
 
 ### Testpersoon 2. Servin Nissen (24, student)
 1. Ergens heb ik zoiets van: "Als ik zou daten, zou ik een site kiezen die een wat serieuzere uitstraling heeft." Ook vind ik het raar dat de knop op de homepagina "verzenden" heet. Waarom niet "Log in"
