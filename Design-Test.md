@@ -7,7 +7,7 @@ Om erachter te komen of het design past bij mijn doelgroep heb ik een test samen
 
 2. Maak nu een account aan. Waren alle stappen in het proces duidelijk en kon je alles makkelijk vinden?
 
-3. Log nu in. Vind je dat de informatie van de potentiële matches voldoende is? Wat zou je zelf nog toevoegen of verwijderen?
+3. Log nu in. Vind je dat de informatie van de potentiële matches voldoende is? Wat zou je zelf nog toevoegen, verwijderen of veranderen?
 
 4. Vind je dat de website consistent is vormgegeven? Waaraan zie je dat?
 
@@ -16,7 +16,20 @@ Om erachter te komen of het design past bij mijn doelgroep heb ik een test samen
 6. Zou je zelf deze datingsite gebruiken?
 
 ### Testpersoon 1. Lola Zillig (20, student)
-1. 
+1. Ja, want de kleur is leuk. Het ziet er uitnodigend uit. De icoontjes zien er leuk uit. Heel leuk dat het beweegt. Alleen vind ik het raar waarom de onderkant deels wit wordt.
+
+2. Ja, Ik vond de knoppen heel duidelijk en het stappenplan van Naam, achternaam enzo klopte gewoon. Alleen vond ik het gek dat de test scheef stond op de derde pagina. 
+
+Waarom ben ik niet meteen ingelogd nadat ik een account heb aangemaakt? Ik ben nu m'n wachtwoord al vergeten...
+
+3. Leuk. Het is goed te zien dat het verschillende mensen zijn, omdat ze allemaal een eigen vierkantje hebben. Voor de rest vind ik dat de informatie gewoon klopt. Dit is het eerste wat je wilt weten over de persoon
+
+4. Ja, want het lettertype komt overeen met de logo's. Echt hetzelfde "stijltje". De kleur blauw komt overal goed in terug
+
+5. Het lettertype, omdat ik het een beetje een slordig lettertype vind. Oude mensen zouden dit bijvoorbeeld moeilijk kunnen lezen. Ik houd meer van lichte bolle lettertypes
+
+6. 
+**Lola**: Nee, ik zou het niet gebruiken omdat het niet een bekende datingsite is. Ik zou eerder kiezen voor Lexa vanwege hun naamsbekendheid.
 
 ### Testpersoon 2. Servin Nissen (24, student)
 1. Ergens heb ik zoiets van: "Als ik zou daten, zou ik een site kiezen die een wat serieuzere uitstraling heeft." Ook vind ik het raar dat de knop op de homepagina "verzenden" heet. Waarom niet "Log in"
@@ -55,6 +68,19 @@ De uitstraling van de pagina ziet er speels uit en vooral gericht op jongeren. W
 6. Als dit een succes zou worden en veel mensen zouden het gebruiken EN als ik single was, zou ik het zeker overwegen. 
 
 ### Testpersoon 4. Martine Kastelein (54, verpleegkundige)
-1. 
+1. Ja, het ziet er erg leuk uit, wat kan ik er anders op zeggen? fris?
 
-2. Waarom kan ik niet terug naar de eerste pagina?
+2. 
+**Martine**: Waarom kan ik bij het aanmelden niet terug naar de eerste pagina? 
+
+**Emiel**: Waarom zou je dat willen? je hebt toch net op "Create An Account" geklikt?
+
+**Martine**: Ja, maar ik klikte gewoon op alles om te kijken wat het zou doen. 
+
+3. Waarom hebben alle gebruikers zulke korte teksten? Dan kan ik er toch niet achterkomen hoe ze zijn? En waarom staat "Kinderen" erbij? misschien wil ik dat wel helemaal niet zeggen.
+
+4. Ja, het sluit toch allemaal goed op elkaar aan? en de kleuren zijn hetzelfde. Je kan zien dat het bij elkaar hoort.
+
+5. Ik zou het iets minder "kinderachtig" maken. 
+
+6. Nee, de home-pagina ziet er een beetje onbetrouwbaar uit. Alleen de wolk vind ik wel heel leuk. De letters zijn mij ook wat onserieus. Ik zou liever dan een wat serieuzere uitstraling willen bij een datingsite.
