@@ -6,7 +6,7 @@
 
 **Tech**
 * [Welke Templating-tool is het best?](https://github.com/muise001/TechHerkansing/wiki/Templating-Onderzoek)
-* [CSS or Pre-compiler?](https://github.com/muise001/TechHerkansing/wiki/CSS-of-Pre-Compiler%3F)
+* [CSS of Pre-compiler?](https://github.com/muise001/TechHerkansing/wiki/CSS-of-Pre-Compiler%3F)
 * [Linters](https://github.com/muise001/TechHerkansing/wiki/ESLint)
 
 **Research**
