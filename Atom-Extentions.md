@@ -30,10 +30,12 @@ Ook heb ik een aantal themes installeert.
    * ![Babel react syntax](https://i.github-camo.com/7198f4e45d368c45e221793d8253a05924680aa9/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f72616e646167696f31332f696d6167652f75706c6f61642f76313436333332393236382f4578616d706c655f78617a6177732e706e67)
 
 * **pink-fluffy-atom-dark-syntax** (3.116 Downloads)
-   * Een roze thema die er het beste uitziet met Atom Dark.
+   * ![pink theme](https://github.com/muise001/TechHerkansing/blob/master/readme%20img/pink%20theme.png)
 
 Bovenstaande thema's heb ik wel gebruikt, maar tegenwoordig gebruik ik als UI Theme `One Dark` en als Syntax Theme gebruik ik `Atom Dark`. Deze zijn in mijn ogen het best.
 
 ## Font
 Als Font Family gebruik ik `Operator Mono Lig`. Deze gebruik ik omdat deze bepaalde JavaScript symbolen heeft ingebouwd. 
+
+![editor](https://github.com/muise001/TechHerkansing/blob/master/readme%20img/editor.png)
 
