@@ -15,6 +15,7 @@
 
 **Research**
 * [Doelgroep Onderzoek](https://github.com/muise001/TechHerkansing/wiki/Doelgroep-onderzoek)
+* [Usability Test](https://github.com/muise001/TechHerkansing/wiki/Usability-Test)
 * [Job stories](https://github.com/muise001/TechHerkansing/wiki/Job-Stories)
 * [Competitor onderzoek - Tinder](https://github.com/muise001/TechHerkansing/wiki/Tinder-onderzoek)
 * [Competitor Moodboard](https://github.com/muise001/TechHerkansing/wiki/Competitors-Moodboard)
