@@ -2,6 +2,7 @@
 * [Home](https://github.com/muise001/TechHerkansing/wiki)
 
 **Design**
+* [WireFrames](https://github.com/muise001/TechHerkansing/wiki/First-Wireframes)
 * [Syling ideas](https://github.com/muise001/TechHerkansing/wiki/Design)
 * [Styling Test](https://github.com/muise001/TechHerkansing/wiki/Design-Test)
 
