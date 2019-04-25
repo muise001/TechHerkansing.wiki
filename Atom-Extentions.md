@@ -35,7 +35,7 @@ Ook heb ik een aantal themes installeert.
 Bovenstaande thema's heb ik wel gebruikt, maar tegenwoordig gebruik ik als UI Theme `One Dark` en als Syntax Theme gebruik ik `Atom Dark`. Deze zijn in mijn ogen het best.
 
 ## Font
-Als Font Family gebruik ik `Operator Mono Lig`. Deze gebruik ik omdat deze bepaalde JavaScript symbolen heeft ingebouwd. 
+Als Font Family gebruik ik `Operator Mono Lig`. Deze gebruik ik omdat deze bepaalde JavaScript symbolen heeft ingebouwd. Dit vind ik fijn omdat hierdoor mijn code beter leesbaar wordt.
 
 ![editor](https://github.com/muise001/TechHerkansing/blob/master/readme%20img/editor.png)
 
