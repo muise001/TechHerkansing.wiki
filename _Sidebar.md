@@ -17,4 +17,5 @@
 * [Doelgroep Onderzoek](https://github.com/muise001/TechHerkansing/wiki/Doelgroep-onderzoek)
 * [Job stories](https://github.com/muise001/TechHerkansing/wiki/Job-Stories)
 * [Competitor onderzoek - Tinder](https://github.com/muise001/TechHerkansing/wiki/Tinder-onderzoek)
+* [Competitor Moodboard](https://github.com/muise001/TechHerkansing/wiki/Competitors-Moodboard)
 * [Privacy problemen datingsites](https://github.com/muise001/TechHerkansing/wiki/Privacy-Problemen-Dating-Apps)
