@@ -7,7 +7,7 @@ Voordat ik kan beginnen met het bouwen van de datingsite, moet ik eerst weten ho
 ## Adobe InDesign
 
 **1.0 LandingsPagina**
-![Landingspagina](https://github.com/muise001/TechHerkansing/blob/master/readme%20img/landingspagina.png)
+![Landingspagina](https://github.com/muise001/TechHerkansing/blob/master/readme%20img/landpagina.png)
 **2.0 Homepage**
 ![HomePagina](https://github.com/muise001/TechHerkansing/blob/master/readme%20img/home.png)
 **Iconen**
