@@ -10,6 +10,7 @@
 * [Welke Templating-tool is het best?](https://github.com/muise001/TechHerkansing/wiki/Templating-Onderzoek)
 * [CSS of Pre-compiler?](https://github.com/muise001/TechHerkansing/wiki/CSS-of-Pre-Compiler%3F)
 * [Linters](https://github.com/muise001/TechHerkansing/wiki/ESLint)
+* [Extentions](https://github.com/muise001/TechHerkansing/wiki/Atom-Extentions)
 * [DataBase](https://github.com/muise001/TechHerkansing/wiki#de-database)
 
 **Research**
