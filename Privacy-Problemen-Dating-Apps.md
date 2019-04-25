@@ -30,3 +30,7 @@ Ashley Madison heeft bijna niks geleerd van de hack. Ze hebben ervoor gezorgd da
 
 ### Afbeeldingen
 
+<img src="https://github.com/muise001/TechHerkansing/blob/master/readme%20img/eigen%20onderzoek%201.png" />
+<img src="https://github.com/muise001/TechHerkansing/blob/master/readme%20img/eigen%20onderzoek%202.png" />
+<img src="https://github.com/muise001/TechHerkansing/blob/master/readme%20img/eigen%20onderzoek%203.png" />
+<img src="https://github.com/muise001/TechHerkansing/blob/master/readme%20img/eigen%20onderzoek%204.png" />
