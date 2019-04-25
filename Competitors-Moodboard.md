@@ -9,4 +9,3 @@ Om erachter te komen wat werkende formules zijn, kijk ik bij concurrenten hoe zi
 
 ### Pepper
 ![Pepper](https://github.com/muise001/TechHerkansing/blob/master/readme%20img/Pepper.jpeg)
-
