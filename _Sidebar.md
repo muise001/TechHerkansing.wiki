@@ -3,6 +3,7 @@
 
 **Design**
 * [Syling ideas](https://github.com/muise001/TechHerkansing/wiki/Design)
+* [Styling Test](https://github.com/muise001/TechHerkansing/wiki/Design-Test)
 
 **Tech**
 * [Welke Templating-tool is het best?](https://github.com/muise001/TechHerkansing/wiki/Templating-Onderzoek)
