@@ -1,6 +1,14 @@
 **Wiki**
 * [Home](https://github.com/muise001/TechHerkansing/wiki)
 
+**Research**
+* [Doelgroep Onderzoek](https://github.com/muise001/TechHerkansing/wiki/Doelgroep-onderzoek)
+* [Usability Test](https://github.com/muise001/TechHerkansing/wiki/Usability-Test)
+* [Job stories](https://github.com/muise001/TechHerkansing/wiki/Job-Stories)
+* [Competitor onderzoek - Tinder](https://github.com/muise001/TechHerkansing/wiki/Tinder-onderzoek)
+* [Competitor Moodboard](https://github.com/muise001/TechHerkansing/wiki/Competitors-Moodboard)
+* [Privacy problemen datingsites](https://github.com/muise001/TechHerkansing/wiki/Privacy-Problemen-Dating-Apps)
+
 **Design**
 * [WireFrames](https://github.com/muise001/TechHerkansing/wiki/First-Wireframes)
 * [Syling ideas](https://github.com/muise001/TechHerkansing/wiki/Design)
@@ -12,11 +20,3 @@
 * [Linters](https://github.com/muise001/TechHerkansing/wiki/ESLint)
 * [Extentions](https://github.com/muise001/TechHerkansing/wiki/Atom-Extentions)
 * [DataBase](https://github.com/muise001/TechHerkansing/wiki/Database)
-
-**Research**
-* [Doelgroep Onderzoek](https://github.com/muise001/TechHerkansing/wiki/Doelgroep-onderzoek)
-* [Usability Test](https://github.com/muise001/TechHerkansing/wiki/Usability-Test)
-* [Job stories](https://github.com/muise001/TechHerkansing/wiki/Job-Stories)
-* [Competitor onderzoek - Tinder](https://github.com/muise001/TechHerkansing/wiki/Tinder-onderzoek)
-* [Competitor Moodboard](https://github.com/muise001/TechHerkansing/wiki/Competitors-Moodboard)
-* [Privacy problemen datingsites](https://github.com/muise001/TechHerkansing/wiki/Privacy-Problemen-Dating-Apps)
